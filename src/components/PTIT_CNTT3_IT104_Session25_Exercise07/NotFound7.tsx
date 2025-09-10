@@ -1,0 +1,10 @@
+import React from 'react'
+
+export default function NotFound7() {
+  return (
+    <div style={{textAlign:"center"}}>
+      <h1>404 </h1>
+      <h4>Not Found</h4>
+    </div>
+  )
+}
